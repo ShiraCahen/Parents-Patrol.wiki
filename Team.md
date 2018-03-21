@@ -11,11 +11,13 @@ Lilach-Female, lives in Jerusalem, 26, of eastern-Ashkenaz origin.<br/>
 All members of the team completed 12 years of study, with a full matriculation certificate, and students in software engineering third year.
 
 <h3>Client:</h3><hr/>
-The name of the client is: "The Jerusalem Association for Combating Drugs and Alcohol".<br/>
-Contact name - Noa.<br/>
-Mail-noadvorkin@gmail.com<br/>
-Type: Organization.<br/>
-Phone: 052-8722436<br/>
+<ul>
+<li>Name: "The Jerusalem Association for Combating Drugs and Alcohol".</li><br/>
+<li>Contact name - Noa.</li><br/>
+<li>Mail-noadvorkin@gmail.com</li><br/>
+<li>Type: Organization.</li><br/>
+<li>Phone: 052-8722436</li><br/>
+</ul>
 
 <h3>Our Standards:</h3><hr/>
 The team's greatest value is collaboration, we believe that working together maximizes each team's individual abilities and make better results, which bring the project to a high level, thanks to the fact that each member of the team has the place to express, share and try to optimize during the project.</br>
