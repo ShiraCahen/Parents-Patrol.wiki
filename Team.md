@@ -13,7 +13,7 @@ All members of the team completed 12 years of study, with a full matriculation c
 <h3>Client:</h3><hr/>
 <ul>
 <li>Name: "The Jerusalem Association for Combating Drugs and Alcohol".</li><br/>
-<li>Contact name - Noa.</li><br/>
+<li>Contact name - Noa.</li>
 <li>Mail-noadvorkin@gmail.com</li><br/>
 <li>Type: Organization.</li><br/>
 <li>Phone: 052-8722436</li><br/>
