@@ -1,6 +1,6 @@
 
 <h3>Team Members:</h3><hr/>
-<b><a href="https://github.com/oriYedidLevy"><img src="https://avatars3.githubusercontent.com/u/37297824?s=400&v=4"/>Ori</a> | <a href="https://github.com/ShiraCahen">Shira</a> | <a href="https://github.com/Efffi">Efi</a> | <a href="https://github.com/noabu">Noa</a> | <a href="https://github.com/LilachhN">Lilach</a></b>
+<b><a href="https://github.com/oriYedidLevy"><img src="https://avatars3.githubusercontent.com/u/37297824?s=400&v=4" width=50% height=50%/></a> <a href="https://github.com/ShiraCahen"><img="https://github.com/ShiraCahen" width=50% height=50%/></a><a href="https://github.com/Efffi"><img src="https://avatars0.githubusercontent.com/u/37350539?s=400&v=4" width=50% height=50%/></a><a href="https://github.com/noabu"><img src="https://avatars2.githubusercontent.com/u/37350541?s=400&u=2b86c4e028268be6359f6655bf9ca5a272b0f50b&v=4" width=50% height=50%/></a> | <a href="https://github.com/LilachhN"><img src="https://avatars3.githubusercontent.com/u/37312261?s=400&v=4" width=50% height=50%/></a></b>
 
 <h3>Dirversity:</h3><hr/>
 <u>Efi</u> - Male, former religious, lives in Jerusalem, 26, of eastern origin<br/>
