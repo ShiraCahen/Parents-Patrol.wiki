@@ -9,8 +9,7 @@ Ori-Female, married and lives in Tzur Hadassah, 25 years old, of eastern-Ashkena
 Lilach-Female, lives in Jerusalem, 26, of eastern-Ashkenaz origin.<br/>
 All members of the team completed 12 years of study, with a full matriculation certificate, and students in software engineering third year.
 
-Client:
-
+<h3>Client:</h3>
 The name of the client is: "The Jerusalem Association for Combating Drugs and Alcohol".
 Contact name - Noa.
 Mail-noadvorkin@gmail.com
