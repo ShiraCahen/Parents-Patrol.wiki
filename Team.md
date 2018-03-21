@@ -1,6 +1,6 @@
 
 <h3>Team Members:</h3><hr/>
-<b><a href="https://github.com/oriYedidLevy">Ori</a> | <a href="https://github.com/ShiraCahen">Shira</a> | <a href="https://github.com/Efffi">Efi</a> | <a href="https://github.com/noabu">Noa</a> | <a href="https://github.com/LilachhN">Lilach</a></b>
+<b><a href="https://github.com/oriYedidLevy"><img src="https://avatars3.githubusercontent.com/u/37297824?s=400&v=4"/>Ori</a> | <a href="https://github.com/ShiraCahen">Shira</a> | <a href="https://github.com/Efffi">Efi</a> | <a href="https://github.com/noabu">Noa</a> | <a href="https://github.com/LilachhN">Lilach</a></b>
 
 <h3>Dirversity:</h3><hr/>
 <u>Efi</u> - Male, former religious, lives in Jerusalem, 26, of eastern origin<br/>
