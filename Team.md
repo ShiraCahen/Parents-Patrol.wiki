@@ -10,17 +10,16 @@ Lilach-Female, lives in Jerusalem, 26, of eastern-Ashkenaz origin.<br/>
 All members of the team completed 12 years of study, with a full matriculation certificate, and students in software engineering third year.
 
 <h3>Client:</h3>
-The name of the client is: "The Jerusalem Association for Combating Drugs and Alcohol".
-Contact name - Noa.
-Mail-noadvorkin@gmail.com
-Type: Organization.
-Phone: 052-8722436
+The name of the client is: "The Jerusalem Association for Combating Drugs and Alcohol".<br/>
+Contact name - Noa.<br/>
+Mail-noadvorkin@gmail.com<br/>
+Type: Organization.<br/>
+Phone: 052-8722436<br/>
 
-Our Standards:
-The team's greatest value is collaboration, we believe that working together maximizes each team's individual abilities and make better results
-Which bring the project to a high level, thanks to the fact that each member of the team has the place to express, share and try to optimize during the project.
-Another value that the members of the team emphasize is respect and appreciation, meaning that the team respects each other.
-In addition patience and tolerance are An integral part of the team's values.
+<h3>Our Standards:</h3>
+The team's greatest value is collaboration, we believe that working together maximizes each team's individual abilities and make better results, which bring the project to a high level, thanks to the fact that each member of the team has the place to express, share and try to optimize during the project.</br>
+Another value that the members of the team emphasize is respect and appreciation, meaning that the team respects each other.</br>
+In addition patience and tolerance are An integral part of the team's values.</br>
 
-Team Communication:
-We discuss our development on Weekly meetings, on the meetings we are setting goals, and working together on the same place. We have A whatsApp Group related to the project. In addition, We discuss development at our gitter channel. we use Git tools for communication and for version control. We discuss development at our Gitter chat and our whatsapp group chat.
+<h3>Team Communication:</h3>
+We discuss our development on Weekly meetings, on the meetings we are setting goals, and working together on the same place.<br/> We have A whatsApp Group related to the project.<br> In addition, We discuss development at our gitter channel.<br/> We use Git tools for communication and for version control.<br/> We discuss development at our Gitter chat and our whatsapp group chat.
