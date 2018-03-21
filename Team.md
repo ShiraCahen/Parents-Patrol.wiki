@@ -1,12 +1,12 @@
 
-<h1>Team Members:</h1>
-Ori,Shira,Efi,Noa,Lilach
-Dirversity:
-Efi - male, former religious, lives in Jerusalem, 26, of eastern origin
-Shira - Female, religious, married, lives in Jerusalem, 24 years old, of Ashkenaz origin.
-Noa - Female, single, lives in Jerusalem, 26 years old, Tzabarit - fourth generation in Israel, traditional.
-Ori-Female, married and lives in Tzur Hadassah, 25 years old, of eastern-Ashkenaz origin.
-Lilach-Female, lives in Jerusalem, 26, of eastern-Ashkenaz origin.
+<h3>Team Members:</h3>
+Ori, Shira, Efi, Noa, Lilach
+<h3>Dirversity:</h3>
+Efi - male, former religious, lives in Jerusalem, 26, of eastern origin<br/>
+Shira - Female, religious, married, lives in Jerusalem, 24 years old, of Ashkenaz origin.<br/>
+Noa - Female, single, lives in Jerusalem, 26 years old, Tzabarit - fourth generation in Israel, traditional.<br/>
+Ori-Female, married and lives in Tzur Hadassah, 25 years old, of eastern-Ashkenaz origin.<br/>
+Lilach-Female, lives in Jerusalem, 26, of eastern-Ashkenaz origin.<br/>
 All members of the team completed 12 years of study, with a full matriculation certificate, and students in software engineering third year.
 
 Client:
