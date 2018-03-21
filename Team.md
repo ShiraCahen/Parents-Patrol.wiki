@@ -1,8 +1,7 @@
 
 <h1>Team Members:</h1>
 Ori,Shira,Efi,Noa,Lilach
-
-Variance:
+Dirversity:
 Efi - male, former religious, lives in Jerusalem, 26, of eastern origin
 Shira - Female, religious, married, lives in Jerusalem, 24 years old, of Ashkenaz origin.
 Noa - Female, single, lives in Jerusalem, 26 years old, Tzabarit - fourth generation in Israel, traditional.
