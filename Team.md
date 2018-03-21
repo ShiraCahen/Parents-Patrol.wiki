@@ -1,13 +1,13 @@
 
 <h3>Team Members:</h3><hr/>
-**_Ori_ **  |   **_Shira_**   |   **_Efi_**   |   **_Noa_**   |   **_Lilach_**
+<b><a href="https://github.com/oriYedidLevy">Ori</a> | <a href="https://github.com/ShiraCahen">Shira</a> | <a href="https://github.com/Efffi">Efi</a> | <a href="https://github.com/noabu">Noa</a> | <a href="https://github.com/LilachhN">Lilach</a></b>
 
 <h3>Dirversity:</h3><hr/>
-Efi - male, former religious, lives in Jerusalem, 26, of eastern origin<br/>
-Shira - Female, religious, married, lives in Jerusalem, 24 years old, of Ashkenaz origin.<br/>
-Noa - Female, single, lives in Jerusalem, 26 years old, Tzabarit - fourth generation in Israel, traditional.<br/>
-Ori-Female, married and lives in Tzur Hadassah, 25 years old, of eastern-Ashkenaz origin.<br/>
-Lilach-Female, lives in Jerusalem, 26, of eastern-Ashkenaz origin.<br/>
+<u>Efi</u> - Male, former religious, lives in Jerusalem, 26, of eastern origin<br/>
+<u>Shira</u> - Female, religious, married, lives in Jerusalem, 24 years old, of Ashkenaz origin.<br/>
+<u>Noa</u> - Female, single, lives in Jerusalem, 26 years old, Tzabarit - fourth generation in Israel, traditional.<br/>
+<u>Ori</u> - Female, married and lives in Tzur Hadassah, 25 years old, of eastern-Ashkenaz origin.<br/>
+<u>Lilach</u> - Female, lives in Jerusalem, 26, of eastern-Ashkenaz origin.<br/>
 All members of the team completed 12 years of study, with a full matriculation certificate, and students in software engineering third year.
 
 <h3>Client:</h3><hr/>
