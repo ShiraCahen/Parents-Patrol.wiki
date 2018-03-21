@@ -1,6 +1,6 @@
 
 <h3>Team Members:</h3><hr/>
-Ori, Shira, Efi, Noa, Lilach
+Ori   |   Shira   |   Efi   |   Noa   |   Lilach
 
 <h3>Dirversity:</h3><hr/>
 Efi - male, former religious, lives in Jerusalem, 26, of eastern origin<br/>
