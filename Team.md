@@ -1,6 +1,6 @@
 
 <h3>Team Members:</h3><hr/>
-Ori   |   Shira   |   Efi   |   Noa   |   Lilach
+**_Ori_ **  |   **_Shira_**   |   **_Efi_**   |   **_Noa_**   |   **_Lilach_**
 
 <h3>Dirversity:</h3><hr/>
 Efi - male, former religious, lives in Jerusalem, 26, of eastern origin<br/>
@@ -25,4 +25,4 @@ Another value that the members of the team emphasize is respect and appreciation
 In addition patience and tolerance are An integral part of the team's values.</br>
 
 <h3>Team Communication:</h3><hr/>
-We discuss our development on Weekly meetings, on the meetings we are setting goals, and working together on the same place.<br/> We have A whatsApp Group related to the project.<br> In addition, We discuss development at our gitter channel.<br/> We use Git tools for communication and for version control.<br/> We discuss development at our Gitter chat and our whatsapp group chat.
+We discuss our development on Weekly meetings, on the meetings we are setting goals, and working together on the same place.<br/> We have A whatsApp Group related to the project.<br> In addition, We discuss development at our gitter channel.<br/> We use Git tools for communication and for version control.<br/> We discuss development at our <a href="https://gitter.im/Parents-Patrol/Lobby">Gitter chat</a> and our whatsapp group chat.
