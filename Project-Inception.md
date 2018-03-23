@@ -1,6 +1,6 @@
-<h2>
-Process
-</h2>
+
+## Process
+
 We use a hybrid of waterfall and Scrum processes as the cours requires.Later we may go to Agil's method.
 <p/>
 <h2>
