@@ -24,13 +24,13 @@ Customer will change its requirements|low|low|We will meet with the customer sev
 
 more riskes will update aftermeeting with client.
 
-## Tools and 
+## Tools
 The product will be written in Angular2. In Visual Studio Code. While documenting and sharing the code in the Gitahab.
 
 ##Schedule
+update after meeting with the client.
 
 ##Use Case
-
 update after meeting with the client.
 
 
