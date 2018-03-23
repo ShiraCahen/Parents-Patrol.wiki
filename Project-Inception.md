@@ -2,13 +2,15 @@
 ## Process
 
 We use a hybrid of waterfall and Scrum processes as the cours requires.Later we may go to Agil's method.
-<p/>
+
 ## Initial Feature List
 update after meeting with the client.
-<p/>
+
+
 ## Initial Planning
 update after meeting with the client.
-<p/>
+
+
 ## Risk Management
 
 Risk | Severity | Likely to occur|Steps to reduce risk|
@@ -18,4 +20,17 @@ Customer will not be satisfied with the final result|Medium|low|We will initiate
 The server will fall|high|low|We will try not to overload the server|
 Change in team members Because of disagreement|low|low|We will talk about any problem and disagreement. In the event that we do not reach a solution, we will contact the course staff for consultation|
 Customer will change its requirements|low|low|We will meet with the customer several times before and during the process and verify the requirements|	
-<p/>
+
+
+more riskes will update aftermeeting with client.
+
+## Tools and 
+The product will be written in Angular2. In Visual Studio Code. While documenting and sharing the code in the Gitahab.
+
+##Schedule
+
+##Use Case
+
+update after meeting with the client.
+
+
