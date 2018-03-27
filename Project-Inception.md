@@ -31,7 +31,7 @@ Customer will change its requirements|low|low|We will meet with the customer sev
 more riskes will update aftermeeting with client.
 
 ## Tools
-The product will be written in Angular2. In Visual Studio Code.<br>
+The product will be written in Angular2. In Visual Studio Code,
 While documenting and sharing the code in the Gitahab.
 
 ## Deployment
