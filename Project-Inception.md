@@ -12,13 +12,13 @@ Development of a smartphone application that will include the following features
 3. The data will be stored in a server and will be send to the admin and head teams.<br>
 
 ## Initial Planning
-Followed by the first meeting with the client:<br>
+Followed by the first meeting with the client, and the given requierments:<br>
 1. Initial layout design for the application.
-2. 
-
+2. Buildying the application structure.
+3. Development process.
+4. Presenting an initial result to the client.
 
 ## Risk Management
-
 Risk | Severity | Likely to occur|Steps to reduce risk|
 --- | --- | ---|--- |
 Unknown development environment|Medium|high|Learning from Google and get help from friends| 
