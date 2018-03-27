@@ -32,7 +32,7 @@ more riskes will update aftermeeting with client.
 
 ## Tools
 The product will be written in Angular2. In Visual Studio Code,
-While documenting and sharing the code in the Gitahab.
+while documenting and sharing the code in the Gitahab.
 
 ## Deployment
 Deployment by using Google Fiarebase.
