@@ -1,14 +1,20 @@
 
 ## Process
-
-We use a hybrid of waterfall and Scrum processes as the cours requires.Later we may go to Agil's method.
+We are using both waterfall and Scrum processes as the cours requires.
+Later, we may use the Agile method.
 
 ## Initial Feature List
-update after meeting with the client.
-
+Development of a smartphone application that will include the following features:
+1. Login(divided to levels of hierarchy: admin,teams and head teams).<br>
+2. Inserting reports:<br>
+    - Option to mark specific informations: area, youth activity(or none), amount of people.<br>
+    - Option to add remarks.<br>
+3. The data will be stored in a server and will be send to the admin and head teams.<br>
 
 ## Initial Planning
-update after meeting with the client.
+Followed by the first meeting with the client:<br>
+1. Initial layout design for the application.
+2. 
 
 
 ## Risk Management
