@@ -31,10 +31,16 @@ Customer will change its requirements|low|low|We will meet with the customer sev
 more riskes will update aftermeeting with client.
 
 ## Tools
-The product will be written in Angular2. In Visual Studio Code. While documenting and sharing the code in the Gitahab.
+The product will be written in Angular2. In Visual Studio Code.<br>
+While documenting and sharing the code in the Gitahab.
+
+## Deployment
+Deployment by using Google Fiarebase.
+
+## Version Control
+By the GitHub system.
 
 ## Use Case
 <div>
 <img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/%D7%90%D7%A4%D7%9C%D7%99%D7%A7%D7%A6%D7%99%D7%94.jpg"/>
-
 </div>
