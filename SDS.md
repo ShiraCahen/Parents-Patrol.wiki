@@ -23,6 +23,9 @@ Verifying that the user is real|Check in the database that the logged in user is
 Ussing app|The volunteer can login and fill in events: in real time or after the patrol|high|
 
 ## Related Documentation:
+[risk management][risk]
+[risk]:https://github.com/ShiraCahen/Parents-Patrol/blob/master/SRS.docx
+
 risk management[risk management]
 [risk management]:https://github.com/ShiraCahen/Parents-Patrol/wiki/Risk-Managment
 
