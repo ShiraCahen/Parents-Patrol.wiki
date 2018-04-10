@@ -13,7 +13,7 @@ We intend to capture the significant architectural and design decisions in our p
 
 ## Main Capabilities:
 Capability | Description| Risk level |
---- | --- | ---|--- |
+--- | --- | ---|
 Registering into the system|Our group members need to be able to register into the system|high| 
 Adding an event in real time|Every volunteer can add a real-time event and send it to the admin and to the coordinator.|high|
 Generate reports and send them in real time|The volunteer will fill report in real time and it will be send to the staff.|high|
