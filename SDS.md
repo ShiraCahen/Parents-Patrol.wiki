@@ -1,15 +1,30 @@
-Introduction Document Goals:
+## Introduction Document Goals:
 This document will describe in detail the software architecture and design of our project. 
 In this document we will describe the structure of the various classes in our project.
 This document will provide several views of the system design to facilitate communication and understanding the system. 
 We intend to capture the significant architectural and design decisions in our project.
 
-Main Goals:
+## Main Goals:
 1. Planning the system correctly and efficiently.
 2. Preparing a clear code without duplicates divided into organized structures. 
 3. Checking the correctness of the software design.
 4. Preparing an orderly structure as a preparetion to write the code.
 5. Checking the correctness of the structure.
+
+## Main Capabilities:
+Capability | Description| Risk level |
+--- | --- | ---|--- |
+Registering into the system|Our group members need to be able to register into the system|high| 
+Adding an event in real time|Every volunteer can add a real-time event and send it to the admin and to the coordinator.|high|
+Generate reports and send them in real time|The volunteer will fill report in real time and it will be send to the staff.|high|
+Adding a new volunteer and coordinator|You can add new volunteers with certain certificate|Tha admin can add coordonators into the system. the coordinators can add volunteers into the system.|high|
+Statistic report and sum paragraph|The system will provide statistics with different criteria. Moreover the system will provide a sum paragraph about a hot area to the admin|medium|
+Ussing app|The volunteer can login and fill in events: in real time or after the patrol|high|
+
+
+
+
+
 
 
 Related Documentation
