@@ -27,12 +27,15 @@ Ussing app|The volunteer can login and fill in events: in real time or after the
 
 [risk]:https://github.com/ShiraCahen/Parents-Patrol/wiki/Risk-Managment
 
-UML Modeling
+## UML Modeling:
 Deployment Diagrams
 deployment diagrams
 
-Class Diagrams
+## Class Diagrams:
 class diagram
+
+## Statechart Digram:
+
 
 Persistence
 Still the organization has not decided where to store database. Currently the application's data, the information about the activities, as well the system structure and objects - will be stored in a database placed at the organization’s server firebases.
