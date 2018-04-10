@@ -22,15 +22,9 @@ Statistic report and sum paragraph|The system will provide statistics with diffe
 Verifying that the user is real|Check in the database that the logged in user is indeed an existing user|medium|
 Ussing app|The volunteer can login and fill in events: in real time or after the patrol|high|
 
-
-
-
-
-
-
-Related Documentation
+## Related Documentation:
 risk management
-user manual
+
 UML Modeling
 Deployment Diagrams
 deployment diagrams
