@@ -21,33 +21,33 @@ Adding a new volunteer and coordinator|The admin can add coordonators into the s
 Statistic report and sum paragraph|The system will provide statistics with different criteria. Moreover the system will provide a sum paragraph about a hot area to the admin|medium|
 Verifying that the user is real|Check in the database that the logged in user is indeed an existing user|medium|
 Ussing app|The volunteer can login and fill in events: in real time or after the patrol|high|
-<p/>
+
 ## Related Documentation:
 [risk management][risk]
 
 [risk]:https://github.com/ShiraCahen/Parents-Patrol/wiki/Risk-Managment
-<p/>
+
 ## UML Modeling:
 Deployment Diagrams
-<p/>
+
 ## CRC Cards:
 
 <img src = "https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/crc1.PNG"/>
 <img src = "https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/crc2.PNG"/>
 <img src = "https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/crc3.PNG"/>
-<p/>
+
 ## Class Diagrams:
 
 <img src = "https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/ClassDiagram-SDS.jpg"/>
-<p/>
+
 ## Statechart Digram:
 
 <img src = "https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/StatechartSDS.jpg"/>
-<p/>
+
 ## Persistence:
 1. The application's data and the information about the volunteers - will be stored in a database placed at the organization’s server firebases.
 2. When the device is connected the data base synchronizes the local data changes in real time.
-<p/>
+
 ## Non-functional Requirements:
 1. security - The information stored in the database will be kept confidential and will not be exposed out. 
 Only authorized users, the administrator and the code writers, are the ones who can be exposed to this information.
