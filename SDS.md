@@ -36,6 +36,7 @@ class diagram
 
 ## Statechart Digram:
 
+<img src = "https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/StatechartSDS.jpg"/>
 
 Persistence
 Still the organization has not decided where to store database. Currently the application's data, the information about the activities, as well the system structure and objects - will be stored in a database placed at the organization’s server firebases.
