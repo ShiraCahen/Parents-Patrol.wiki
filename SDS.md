@@ -19,6 +19,7 @@ Adding an event in real time|Every volunteer can add a real-time event and send 
 Generate reports and send them in real time|The volunteer will fill report in real time and it will be send to the staff.|high|
 Adding a new volunteer and coordinator|The admin can add coordonators into the system. the coordinators can add volunteers into the system.|high|
 Statistic report and sum paragraph|The system will provide statistics with different criteria. Moreover the system will provide a sum paragraph about a hot area to the admin|medium|
+Verifying that the user is real|Check in the database that the logged in user is indeed an existing user|medium|
 Ussing app|The volunteer can login and fill in events: in real time or after the patrol|high|
 
 
