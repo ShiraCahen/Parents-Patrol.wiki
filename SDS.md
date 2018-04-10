@@ -29,7 +29,12 @@ Ussing app|The volunteer can login and fill in events: in real time or after the
 
 ## UML Modeling:
 Deployment Diagrams
-deployment diagrams
+
+## CRC Cards:
+
+<img src = "https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/crc1.PNG"/>
+<img src = "https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/crc2.PNG"/>
+<img src = "https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/crc3.PNG"/>
 
 ## Class Diagrams:
 
