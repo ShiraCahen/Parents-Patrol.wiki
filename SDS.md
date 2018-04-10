@@ -24,10 +24,7 @@ Ussing app|The volunteer can login and fill in events: in real time or after the
 
 ## Related Documentation:
 [risk management][risk]
-[risk]:https://github.com/ShiraCahen/Parents-Patrol/blob/master/SRS.docx
-
-risk management[risk management]
-[risk management]:https://github.com/ShiraCahen/Parents-Patrol/wiki/Risk-Managment
+[risk]:https://github.com/ShiraCahen/Parents-Patrol/wiki/Risk-Managment
 
 UML Modeling
 Deployment Diagrams
