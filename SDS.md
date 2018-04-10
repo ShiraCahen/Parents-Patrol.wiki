@@ -44,20 +44,7 @@ deployment diagrams
 2. When the device is connected the data base synchronizes the local data changes in real time.
 
 ## Non-functional Requirements:
-The design suggested in this document is related to the following non-functional requirements:
-
-security - The system protects the details of patients in the organization by not being accessible to any user or available to the public, but only to the organization's managers who need this information.
-maintainability - The customer is given the ability to change the product according to his requirements, meaning that the customer will be able to continue to repair and modify the finished application easily without us. We provide this option because the application provides the customer with things that can be changed such as: route changes (different tour routes can change due to changes in levels of activities in certain places), change of team leaders (departure or change of staff), and so on..
-usability - The product will contribute to the efficiency of the organization's work: through a more convenient and accessible information gathering, access to the tour map in real time. When these are the main problems that are currently being created for the customer.
-Initial Test Plan (optional)
-In order to make sure that our program will create genuine reports and will show the correct and realistic statistics, there is a need in tests that will verify this issue.
-
-Accessing from different Mobile Phones .
-Opening dummy accounts and check the behavior the application.
-After insert a new volunteers to the BD there is a need to verify that all data was fully and correctly uploaded.
-After Add and remove volunteers from the trainer lists.
-Creating a genuine report that reflects the correct information.
-Check the availability of push notifications by sending event and attendance form submit.
-Build prototype sketch and present it to the client
-Testing the application with the client framework
-Test the database by trying to save a lot of information and see how we maintain it effectively.
+1. security - The information stored in the database will be kept confidential and will not be exposed out. 
+Only authorized users, the administrator and the code writers, are the ones who can be exposed to this information.
+2. maintainability - The customer is given the ability to change the product according to his requirements. We provide this option because the application has things that can be change with the passing of time such as: change of the admin, coordinator, and so on..
+3. usability - The product will contribute to the work efficiency of the organization's: a much easier and fast way to fill out the patrol report, moreover, to obtain the findings by analyzing the data in a clear and understandable way.
