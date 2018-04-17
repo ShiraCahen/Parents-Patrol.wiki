@@ -62,4 +62,4 @@ Iteration 1 MVP
 
 
 <!-- Links -->
-[kanban] : https://github.com/ShiraCahen/Parents-Patrol/projects/1?add_cards_query=is%3Aopen
+[kanban]: https://github.com/ShiraCahen/Parents-Patrol/projects/1?add_cards_query=is%3Aopen
