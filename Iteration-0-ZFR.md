@@ -21,7 +21,8 @@ This ZFR document describes which missions we done already and which missions we
 
 ## prototype:
 <img src = "https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/login.PNG"/>
-### Documentation of Relevant links
+
+## Documentation of Relevant links
 
 * [User Manual][user-men]
 
