@@ -9,5 +9,5 @@
 * End Shift
 * Setting report
 * Total Estimation 1 week.
-* at the end of this iteration, we would have also defined software requirements, according client requests.
+ 
 
