@@ -34,7 +34,7 @@ This ZFR document describes which missions we done already and which missions we
 
 * [User Manual][user-men]
 
-* Development Manual
+* [Development Manual][Development Manual-repo]
 
 * [SRS][srs-repo]
 
@@ -61,3 +61,4 @@ Iteration 1 MVP
 [user-men]: https://github.com/ShiraCahen/Parents-Patrol/wiki/User-Manual
 [srs-repo]:https://github.com/ShiraCahen/Parents-Patrol/wiki/SRS
 [sds-repo]:https://github.com/ShiraCahen/Parents-Patrol/wiki/SDS
+[Development Manual-repo]:https://github.com/ShiraCahen/Parents-Patrol/wiki/Development-Manual
