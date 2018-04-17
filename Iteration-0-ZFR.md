@@ -35,15 +35,15 @@ This ZFR document describes which missions we done already and which missions we
 ## Documentation
 
 ### Documentation of Relevant links
-Prototype
+* Prototype
 
-User Manual
+* [User Manual][user-men]
 
-Development Manual
+* Development Manual
 
-SRS
+* [SRS][srs-repo]
 
-SDS
+* [SDS][sds-repo]
 
 # Meeting Summaries
 
@@ -63,3 +63,6 @@ Iteration 1 MVP
 
 <!-- Links -->
 [kanban]: https://github.com/ShiraCahen/Parents-Patrol/projects/1?add_cards_query=is%3Aopen
+[user-men]: https://github.com/ShiraCahen/Parents-Patrol/wiki/User-Manual
+[srs-repo]:https://github.com/ShiraCahen/Parents-Patrol/wiki/SRS
+[sds-repo]:https://github.com/ShiraCahen/Parents-Patrol/wiki/SDS
