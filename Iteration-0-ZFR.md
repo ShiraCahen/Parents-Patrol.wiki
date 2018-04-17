@@ -4,18 +4,13 @@
 
 The main idea in the PC Web application contains:
 
-Login
-Home Page
-Report Setting
-Useres Setting
-App Screen
-
-### The main idea in mobile application contains:
-
-Login
-Add Report
-Start Shifts
-Set Team
+* Login
+* Home Page
+* Report Setting
+* Useres Setting
+* Add Report
+* Start Shifts
+* Set Team
 
 ## Iteration Goal
 This ZFR document describes which missions we done already and which missions we to do in the future with the priority of each issue. It's help us to understand what is the bugs in our project,in which state we are and about what we need to focus on in order to be able finish our job.
@@ -23,7 +18,7 @@ This ZFR document describes which missions we done already and which missions we
 ## The document include:
 
 * List the User Stories sorted by customer needs and divided by rounds
-* Display our Prototype - the App screens view
+* Display our Prototype - the login screens view
 * Getting started with version management
 * Preliminary documentation
 * Planning the first round using the Scram method
