@@ -10,11 +10,11 @@
 * Setting report
 * Total Estimation 2 week.
 
-##Our results in screen shots:
+## Our results in screen shots:
 
-##Team Goals:
+## Team Goals:
 
-##Next iteration - number 2:
+## Next iteration - number 2:
 
  
 
