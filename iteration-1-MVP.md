@@ -13,6 +13,7 @@
 ## Our results in screen shots:
 
 ## Team Goals:
+Each team member has a task in this iteration, so we will finish all our work for this iteration in time.
 
 ## Next iteration - number 2:
 [iteration2][iter]
