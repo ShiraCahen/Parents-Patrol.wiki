@@ -8,6 +8,13 @@
 * Adding Report
 * End Shift
 * Setting report
-* Total Estimation 1 week.
+* Total Estimation 2 week.
+
+##Our results in screen shots:
+
+##Team Goals:
+
+##Next iteration - number 2:
+
  
 
