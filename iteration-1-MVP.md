@@ -21,13 +21,13 @@ in this iteration we made all our app screens:
 
 ## Results in screen shots:
 * Login screen: <br>
-<img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/login_scr.PNG" height="350" width="350"><br>
+<img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/login_scr.PNG"><br>
 * Home screen: <br>
-<img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/nav_scr.PNG" height="350" width="350"><br>
+<img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/nav_scr.PNG"><br>
 * report screen: <br>
-<img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/fill_repo_scr.PNG" height="350" width="350"><br>
+<img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/fill_repo_scr.PNG"><br>
 * Add user screen: <br>
-<img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/add_user_scr.PNG" height="350" width="350"><br>
+<img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/add_user_scr.PNG"><br>
 
 ## Meeting Summary:
 We chose to work with the Ionic framework after we consulted with other groups that in an advanced stage in their application.
