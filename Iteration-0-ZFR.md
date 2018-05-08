@@ -31,6 +31,7 @@ This ZFR document describes which missions we done already and which missions we
 * [SRS][srs-repo]
 
 * [SDS][sds-repo]
+* [client requirements][client-req]
 
 # Meeting Summaries
 
@@ -55,3 +56,4 @@ In this session we distribute roles of team members, and open a progress table t
 [sds-repo]:https://github.com/ShiraCahen/Parents-Patrol/wiki/SDS
 [Development Manual-repo]:https://github.com/ShiraCahen/Parents-Patrol/wiki/Development-Manual
 [Iteration 1 repo]:https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-1-MVP
+[client-req]:https://github.com/ShiraCahen/Parents-Patrol/blob/master/client%20requirements.docx
