@@ -9,7 +9,7 @@
 - [Retrospective](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-1-MVP#retrospective)
 
 ## Iteration goals
-in this iteration we made all our app screens:
+in this iteration we need to finisg all our app screens:
 * login screen
 * home screen
 * reprorts screen
