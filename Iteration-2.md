@@ -12,4 +12,6 @@
 Finish the iteration in time by dividing tasks for each team member.
 
 ## Next iteration - number 3:
-**will be added
+[iteration2][iter]
+
+[iter]:https://github.com/ShiraCahen/Parents-Patrol/wiki/Iteration-2
