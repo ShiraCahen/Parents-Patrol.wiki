@@ -2,8 +2,8 @@
 
 
 ## Table of Contents
-- [Goals](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-1-MVP#Goals)
-- [Screen shots](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-1-MVP#Our-results-in-screen-shots)
+- [Goals](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-1-MVP#goals)
+- [Screen shots](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-1-MVP#our-results-in-screen-shots)
 
 ## Goals
 * Web user Authentication - the login page
