@@ -21,7 +21,7 @@ in this iteration we made all our app screens:
 
 ## Results in screen shots:
 * Login screen: <br>
-<img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/login_scr.PNG"><br>
+<img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/login_scr.PNG" height=350 weight=250><br>
 * Home screen: <br>
 <img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/nav_scr.PNG"><br>
 * report screen: <br>
