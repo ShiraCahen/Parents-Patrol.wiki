@@ -9,10 +9,8 @@
 - [Retrospective](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-1-MVP#retrospective)
 
 ## Iteration goals
-* Web user Authentication - the login page
-* Start shift
-* Adding Report
-* End Shift
+* the login page
+* Adding Reports
 * Setting report
 * Total Estimation 2 week.
 
