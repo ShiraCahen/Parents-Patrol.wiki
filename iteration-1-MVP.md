@@ -2,10 +2,13 @@
 
 
 ## Table of Contents
-- [Goals](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-1-MVP#goals)
-- [Screen shots](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-1-MVP#our-results-in-screen-shots)
+- [Iteration goals](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-1-MVP#iteration-goals)
+- [Results in screen shots](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-1-MVP#results-in-screen-shots)
+- [Team Goals](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-1-MVP#team-goals)
+- [Next iteration](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-1-MVP#team-goals)
 
-## Goals
+
+## Iteration goals
 * Web user Authentication - the login page
 * Start shift
 * Adding Report
@@ -13,7 +16,7 @@
 * Setting report
 * Total Estimation 2 week.
 
-## Our results in screen shots:
+## Results in screen shots:
 * Home page<br>
 <img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/home.PNG" height="350" width="350"><br>
 * Report<br>
