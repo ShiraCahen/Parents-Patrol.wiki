@@ -41,6 +41,8 @@ Each team member worked and finished the tasks in time.<br>
 We collaborated when needed and the result is what we excpected.<br>
 [Parents Patrol](https://parentpatrol-b3347.firebaseapp.com/)
 
+## Tests: 
+we cheked the app on the web-if it looks good, and checed if the pages have changed properly when clicking the appropriate buttons  (in this iteration there isn't much things to test).
 
 ## Next iteration - number 2:
 [iteration2][iter]
