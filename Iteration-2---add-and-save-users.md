@@ -8,6 +8,7 @@
 * Creating usernames and password in the database so we can check our login scree.
 * Total Estimation 2 weeks.
 
+<img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/loginerr.PNG" height=350 weight=250><br>
 <img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/Capture.PNG" height=350 weight=250><br>
 
 ## Team Roles:
@@ -21,7 +22,7 @@ Shira: iteration 2 + converting the report into a paragraph and sent it to the a
 Finish the iteration in time by dividing tasks for each team member.
 
 ## Testing:
-firebase login check: We entered usernames that are in the database and usernames thar aren'tץ
+firebase login check: We entered usernames that are in the database and usernames that aren't.
 Moreover, we add a user through the aplication 'add user' screen and check that everything was done correctly and as expected.
 Last finishing on the design: Tests between the computer and the application - the screens are not destroyed, the pictures and other components are changing there size and in a good way.
 
