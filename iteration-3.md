@@ -6,6 +6,7 @@
 Login page <br/>
 add user page <br/>
 hot report page <br/>
+</p>
 * making statistics from the report.
 * changing the home screen acording to the user: admin, coordinator and team.
 * wrinting iteration three.
