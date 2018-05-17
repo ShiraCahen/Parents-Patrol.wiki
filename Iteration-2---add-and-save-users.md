@@ -8,6 +8,8 @@
 * Creating usernames and password in the database so we can check our login scree.
 * Total Estimation 2 weeks.
 
+<img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/Capture.PNG" height=350 weight=250><br>
+
 ## Team Roles:
 Ori: convert the report into a paragraph and sent it to the admin mail + Last finishing on the design.
 Efi: Create usernames and password in the database so we can check our login screen.
