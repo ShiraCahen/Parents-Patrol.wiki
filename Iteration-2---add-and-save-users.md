@@ -21,7 +21,8 @@ Shira: iteration 2 + converting the report into a paragraph and sent it to the a
 Finish the iteration in time by dividing tasks for each team member.
 
 ## Testing:
-firebase login check: We entered usernames that are in the database and usernames thar aren't, add a user through the aplication 'add user' screen and check that everything was done correctly and as expected.
+firebase login check: We entered usernames that are in the database and usernames thar aren'tץ
+Moreover, we add a user through the aplication 'add user' screen and check that everything was done correctly and as expected.
 Last finishing on the design: Tests between the computer and the application - the screens are not destroyed, the pictures and other components are changing there size and in a good way.
 
 ## Retrospective:
