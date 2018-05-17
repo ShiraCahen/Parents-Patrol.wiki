@@ -11,10 +11,10 @@
 login screen in case there is no username or password or the input is incorrect:
 <br/>
 <img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/loginerr.PNG" height=350 weight=250>
-
+<p/>
 the cold report screen: 
 <br/>
-<img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/Capture.PNG" height=350 weight=250>
+<img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/cold.PNG" height=350 weight=250>
 
 ## Team Roles:
 * Ori: convert the report into a paragraph and sent it to the admin mail + Last finishing on the design.
