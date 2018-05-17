@@ -1,10 +1,10 @@
 ## iteration 3 - functionality:
 
 ## At this iteration we will do:
-* Error messages if the entered information is incorrect or not filled in: 
-Login page
-add user page
-hot report page
+* Error messages if the entered information is incorrect or not filled in: </br>
+Login page <br/>
+add user page <br/>
+hot report page <br/>
 * making statistics from the report.
 * changing the home screen acording to the user: admin, coordinator and team.
 * wrinting iteration three.
