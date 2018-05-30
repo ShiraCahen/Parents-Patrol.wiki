@@ -37,4 +37,4 @@ The project progress is well and some of the tasks are finished within the given
 ## Next iteration - number 3:
 [iteration3][iter]
 
-[iter]:https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-3
+[iter]:https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-3---functionality
