@@ -47,4 +47,4 @@ we cheked the app on the web-if it looks good, and checed if the pages have chan
 ## Next iteration - number 2:
 [iteration2][iter]
 
-[iter]:https://github.com/ShiraCahen/Parents-Patrol/wiki/Iteration-2
+[iter]:https://github.com/ShiraCahen/Parents-Patrol/wiki/Iteration-2-----server
