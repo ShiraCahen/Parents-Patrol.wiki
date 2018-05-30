@@ -9,11 +9,11 @@
 * Total Estimation 2 weeks.
 
 ## Team Roals:
-Lilach: error messages and pedometer.
-Noa: changing the home screen acording to the user: admin, coordinator and team.
-Efi: changing the home screen acording to the user: admin, coordinator and team.
-Ori: Details of the tour locations for each Sayeret.
-Shira: sending the report to an email and Change application structure.
+* Lilach: error messages and pedometer.
+* Noa: changing the home screen acording to the user: admin, coordinator and team.
+* Efi: changing the home screen acording to the user: admin, coordinator and team.
+* Ori: Details of the tour locations for each Sayeret.
+* Shira: sending the report to an email and Change application structure.
 
 ## Meeting with our costumer:
 During the iteration we met with our client to coordinate expectations so far. 
