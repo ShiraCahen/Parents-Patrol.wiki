@@ -20,7 +20,7 @@ the cold report screen:
 * Ori: convert the report into a paragraph and sent it to the admin mail + Last finishing on the design.
 * Efi: Create usernames and password in the database so we can check our login screen.
 * Noa: Create statistics from the database.
-* Lilach: Last finishing on the design: making the cold spot screen
+* Lilach: Last finishing on the design: making the cold spot screen and a step counter feature.
 * Shira: iteration 2 + converting the report into a paragraph and sent it to the admin mail.
 
 ## Team Goals:
