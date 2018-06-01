@@ -10,8 +10,8 @@
 
 ## Team Roals:
 * Lilach: error messages and the basis for statistics.
-* Noa: changing the home screen acording to the user: admin, coordinator and team.
-* Efi: changing the home screen acording to the user: admin, coordinator and team.
+* Noa: changing the home screen according to the user: admin, coordinator and team.
+* Efi: changing the home screen according to the user: admin, coordinator and team.
 * Ori: Details of the tour locations for each Sayeret.
 * Shira: sending the report to an email and Change application structure.
 
