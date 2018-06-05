@@ -10,7 +10,7 @@
 
 ## Team Roals:
 * Lilach: error messages and padometer.
-* Noa: Pull the data from the firebase
+* Noa: Pull and push the data from the firebase
 * Efi: changing the home screen according to the user: admin, coordinator and team.
 * Ori: Details of the tour locations for each Sayeret.
 * Shira: Change application structure according to customer demand.
