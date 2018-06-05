@@ -8,19 +8,6 @@
 * Change application structure according to customer demand.
 * Total Estimation 2 weeks.
 
-A general entry screen for filling out reports and filling the Sayeret:
-<br/>
-<img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/siyur.jpg" height=350 weight=250>
-<p/>
-<img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/siyur1.jpg" height=350 weight=250>
-<br/>
-<p/>
-Hotspot report - The places are adapted to the Sayeret
-<br/>
-<img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/hot.jpg" height=350 weight=250>
-<br/>
-We have also made those changes to the cold report
-
 ## Team Roals:
 * Lilach: error messages and the basis for statistics.
 * Noa: changing the home screen according to the user: admin, coordinator and team.
@@ -33,6 +20,21 @@ During the iteration we set up a meeting with our client to coordinate expectati
 The client demanded many changes, some logical within the time remaining and some are not. 
 We explained to our costumer what we could do for sure and what we would try to do within the time we had left. 
 The main points that were added are: dynamic around adding and removing users and places to a tour.
+
+## Product review summary:
+The product at this point include:
+- All the features from the previous iteration
+- Error messages if the entered information is incorrect or not filled.
+- change the home screen acording to the user: admin, coordinator and team.
+- Details of the tour locations for each Sayeret.
+- application structure according to customer demand.
+
+The product can be seen in our [live deployment](https://parents-patrol.firebaseapp.com/)
+
+## Testing:
+Check that all error messages work when needed. For example: Inserting a user whom does not exist, adding a user without entering the required information that marked with an asterisk.
+Checking that the Home screen changes based on the user type: Adding users under a different category and checking that the user sees only the currect permissions on the home page
+Check that for each Sayeret that selected on the general page, the specific points will be opened on the report pages(hot and cold). In addition testing for lack of a reconnaissance markup.
 
 ## Next iteration - number 4:
 **will be added
