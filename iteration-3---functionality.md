@@ -33,8 +33,8 @@ The product can be seen in our [live deployment](https://parents-patrol.firebase
 
 ## Testing:
 Check that all error messages work when needed. For example: Inserting a user whom does not exist, adding a user without entering the required information that marked with an asterisk.
-Checking that the Home screen changes based on the user type: Adding users under a different category and checking that the user sees only the currect permissions on the home page
+Checking that the Home screen changes based on the user type: Adding users under a different category and checking that the user sees only the currect permissions on the home page.
 Check that for each Sayeret that selected on the general page, the specific points will be opened on the report pages(hot and cold). In addition testing for lack of a reconnaissance markup.
 
 ## Next iteration - number 4:
-**will be added
+[iteration 4](https://github.com/ShiraCahen/Parents-Patrol/wiki/iteration-4-finishing-the-app)
