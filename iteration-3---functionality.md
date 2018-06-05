@@ -13,6 +13,7 @@ A general entry screen for filling out reports and filling the Sayeret:
 <img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/siyur.jpg" height=350 weight=250>
 <p/>
 <img src="https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/siyur1.jpg" height=350 weight=250>
+<br/>
 <p/>
 Hotspot report - The places are adapted to the Sayeret
 <br/>
