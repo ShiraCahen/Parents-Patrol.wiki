@@ -12,7 +12,7 @@
 * Noa: write wiki page for iteration 4 & final design.
 * Efi: Loading the app to google play & app store.
 * Ori: making statistics from the report(via excel).
-* Shira: 
+* Shira: Create an explanation form for the manager & handle all customer change requests.
 
 ## Meeting with our costumer:
 During the iteration we set up a meeting with our client to coordinate expectations so far. 
