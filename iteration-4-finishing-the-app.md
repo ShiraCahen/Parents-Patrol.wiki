@@ -9,7 +9,7 @@
 
 ## Team Roals:
 * Lilach:making icons for loading application to google play &app store .
-* Noa: write wiki page for iteration 4.
+* Noa: write wiki page for iteration 4 & final design.
 * Efi: Loading the app to google play & app store.
 * Ori: making statistics from the report(via excel).
 * Shira: 
