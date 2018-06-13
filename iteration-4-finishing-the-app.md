@@ -8,10 +8,10 @@
 * add option for admin to add and delete gardens and places
 
 ## Team Roals:
-* Lilach: .
-* Noa: 
-* Efi: 
-* Ori: 
+* Lilach:making icons for loading application to google play &app store .
+* Noa: write wiki page for iteration 4.
+* Efi: Loading the app to google play & app store.
+* Ori: making statistics from the report(via excel).
 * Shira: 
 
 ## Meeting with our costumer:
