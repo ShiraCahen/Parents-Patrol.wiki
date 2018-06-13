@@ -30,12 +30,10 @@ In addition, we agreed with the client on the following:
 
 ## Product review summary:
 The product at this point include:
-- All the features from the previous iteration
--button that send all the reports together.
--more changes of the design for the final product.
--
--
--
+* All the features from the previous iteration
+* button that send all the reports together.
+* more changes of the design for the final product.
+
 
 The product can be seen in our [live deployment](https://parents-patrol.firebaseapp.com/)
 
