@@ -34,8 +34,7 @@ The product at this point include:
 * button that send all the reports together.
 * more changes of the design for the final product.
 * new page to watch reports.
-
-
+* logout button.
 
 The product can be seen in our [live deployment](https://parents-patrol.firebaseapp.com/)
 
