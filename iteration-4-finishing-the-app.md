@@ -53,8 +53,10 @@ The work process through the project was done in Agile. each iteration was 2 wee
 Commits were done to master branch to avoid big merges across the team and because of that some extreme programming principles were applied in the way of continuous integrations and frequent commits. This work process was perfect for the team n the way that it both set a boundary for features development time and gave us a feedback from the client every two weeks. 
 <br/>
 At first we had a bit of difficulty getting everything done in the given time period, and we felt that it was not bad if some of the missions continued on with us to the next round. 
+<br/>
 But already in the second iteration we realized that this method of action is not good because we do not finish the conditions we set for ourselves and we may be dragged with tasks until after the completion of the project.
 So we learned how to divide the work to exactly fit for two weeks and from the second iteration we learned to finish everything that was needed. If we did not finish one of our tasks we put it aside and kept this task for the end of the last iteration, where we left a few days to return to the completion of previous tasks.
+<br/>
 Of course, these are smaller tasks, such as design and images, and not in critical tasks, which of course we ended with the appropriate iteration.
 <br/>
 In addition, over time, we learned about the strengths of each team member and knew how to divide the tasks more in a more deliberate way so that everything would be done in time and in the best possible way.
