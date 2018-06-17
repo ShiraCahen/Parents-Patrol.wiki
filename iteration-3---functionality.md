@@ -9,7 +9,7 @@
 * Total Estimation 2 weeks.
 
 ## Team Roals:
-* Lilach: error messages and padometer.
+* Lilach: error messages and the manager page.
 * Noa: Pull and push the data from the firebase
 * Efi: changing the home screen according to the user: admin, coordinator and team.
 * Ori: Details of the tour locations for each Sayeret.
