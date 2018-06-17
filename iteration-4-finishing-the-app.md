@@ -74,8 +74,33 @@ In addition it's save an annual payment to an app store.
 
 ### Project-wide retrospective
 * implementaion -
-After the first meeting, we were sure that we should use Angular, because the practitioner of the course taught us this language as the programming language of the course, but after about three weeks of developing the code we realized that Angular did not meet our requirements in terms of creating the application. Creating a website and an app that is supported on different platforms is much more convenient and efficient.
-In this case, this lesson is very important, because we have been deprived of a long time, which was significant during the overall development, and we had to give all of us under pressure to finish the atration time, we could have avoided it, We need to use this app to implement the best.
+After the first meeting, we were sure that we should use Angular, because the practitioner of the course taught us this language as the programming language of the course, but after about three weeks of developing the code we realized that Angular did not meet our requirements , And that we must switch to another language - IONIC.
+In this language, the creation of a website and an app that is supported on different platforms is much more convenient and efficient.
+In his case, this lesson is very important because it has been stolen from us for a long time, which was significant during the overall development.
+* Requirements -
+ During our first meeting with the client, it was made clear to us what she expected the app to have.
+ We did meet our requirements, but at the second meeting we showed her the product, she decided that the structure she chose was less "friendly" to the user, and that we had to change it (although it was made clear to her at the meeting that it might happen but she still insisted).
+So we had to change the structure of the appellation again, which took a long time and energy from us.
+* After talking to Eran at the presentation stage of iteration 3, it was explained to us that the tasks we set for ourselves in the finished etrations did not attract the next iteration, even if we did not finish the task (unlike the way we worked).
+Although we have not experienced any problems, we understand that what can be achieved is failure to meet the customer's basic requirements (for example, continuing to design the app from iteration to iteration ,and leaving little time for its functionality).
+
+### Data Security:
+In our system the subject of information security is expressed in the login page (Validation of the user name and password) and the different permissions of each user type - accordingly each of the three types (manager, coordinator and explorer) a different page open, ans this according to customer requirements.
+That is to say, in our case - the desired are also found.
+
+### A general reference to the processes, methods and tools that you have worked on:
+As we said earlier, we first wrote in the programming language - Angular and then, following the team's decision, we switched to an ionic programming language that is more efficient, convenient and user-friendly.
+We also used Android Studio to add features that can not be implemented through the ionic, and to create an APK file through which the app can be installed on all devices.
+
+### Discussion of the main topic of your choice of course content and how it is reflected in the project:
+Staff:
+Throughout the life of the project, we have been careful to maintain the values ​​of the team - to respect each other, without quarrels and disputes, 
+and to always give a feeling and a comfortable atmosphere to each other.
+On two main things that we learned in the course, we have best implemented ourselves:
+A. Mutual help - At any time, when one of the staff members could not solve the problem and so on,
+the team would always help him and help him overcome the obstacles.
+B. Involvement - Throughout the project, all the members of the team knew each other - in what field they were involved, 
+how they implemented the code (functionalism, algorithm selection, etc.).
 
 ## Team values
 As a team, we managed to collaborate very well throughout the entire project.
