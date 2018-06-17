@@ -40,9 +40,17 @@ The product can be seen in our [live deployment](https://parents-patrol.firebase
 
 ## Testing:
 * Check that the client is able to use the app easily.
-* Check that the app's users understand the attached form and are able to implement it.
-* Check that the deletion and addition buttons of the areas do work by adding cruisers and gardens in several variations.
+* Check that the users understand the attached form and are able to implement it.
+* Check that the add and delete buttons of the areas do work by adding cruisers and gardens in several variations.
 * Check that the Insert image button works and that the option to take a picture opens.
 * Check that the data is sent to FairBase as required.
 * Check that the data extraction from the database is working properly and that the watch button on the intended page works.
 * Check that the logout button is working, and does disconnect from the current user and returns to the login page.
+
+## Development progress:
+Each iteration took two weeks. 
+At first we had a bit of difficulty getting everything done in the given time period, and we felt that it was not bad if some of the missions continued on with us to the next round. 
+But already in the second iteration we realized that this method of action is not good because we do not finish the conditions we set for ourselves and we may be dragged with tasks until after the completion of the project.
+So we learned how to divide the work to exactly fit for two weeks and from the second iteration we learned to finish everything that was needed. If we did not finish one of our tasks we put it aside and kept this task for the end of the last iteration, where we left a few days to return to the completion of previous tasks.
+Of course, these are smaller tasks, such as design and images, and not in critical tasks, which of course we ended with the appropriate iteration.
+In addition, over time, we learned about the strengths of each team member and knew how to divide the tasks more in a more deliberate way so that everything would be done in time and in the best possible way.
