@@ -61,3 +61,19 @@ Of course, these are smaller tasks, such as design and images, and not in critic
 <br/>
 In addition, over time, we learned about the strengths of each team member and knew how to divide the tasks more in a more deliberate way so that everything would be done in time and in the best possible way.
 
+## How the system is delivered to the client:
+1. Document to the Director:
+We have created a guide to using the Admin app.
+The document is attached:
+2. Create an APK:
+Since this is an internal organization that only they have a permission to access the application, we decided to create an APK file so users can transfer the file (through the WhatsApp or Emile), so by clicking the file you can install the app on the device.
+This can disable all other users who have no premission to have access to the app.
+In addition it's save an annual payment to an app store.
+
+## Lessons and conclusions:
+
+### Project-wide retrospective
+* implementaion -
+After the first meeting, we were sure that we should use Angular, because the practitioner of the course taught us this language as the programming language of the course, but after about three weeks of developing the code we realized that Angular did not meet our requirements in terms of creating the application. Creating a website and an app that is supported on different platforms is much more convenient and efficient.
+In this case, this lesson is very important, because we have been deprived of a long time, which was significant during the overall development, and we had to give all of us under pressure to finish the atration time, we could have avoided it, We need to use this app to implement the best.
+
