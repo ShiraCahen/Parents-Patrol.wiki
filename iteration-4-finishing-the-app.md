@@ -77,3 +77,8 @@ In addition it's save an annual payment to an app store.
 After the first meeting, we were sure that we should use Angular, because the practitioner of the course taught us this language as the programming language of the course, but after about three weeks of developing the code we realized that Angular did not meet our requirements in terms of creating the application. Creating a website and an app that is supported on different platforms is much more convenient and efficient.
 In this case, this lesson is very important, because we have been deprived of a long time, which was significant during the overall development, and we had to give all of us under pressure to finish the atration time, we could have avoided it, We need to use this app to implement the best.
 
+##Team values
+As a team, we managed to collaborate very well throughout the entire project.
+For us, an important values were also respect and the ability to express yourself.
+Overall we managed to maintain our work together in these ways.
+
