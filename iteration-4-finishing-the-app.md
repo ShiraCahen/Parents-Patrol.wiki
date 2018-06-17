@@ -49,7 +49,7 @@ The product can be seen in our [live deployment](https://parents-patrol.firebase
 
 ## Development progress:
 Each iteration took two weeks. 
-</br>
+<br/>
 At first we had a bit of difficulty getting everything done in the given time period, and we felt that it was not bad if some of the missions continued on with us to the next round. 
 But already in the second iteration we realized that this method of action is not good because we do not finish the conditions we set for ourselves and we may be dragged with tasks until after the completion of the project.
 So we learned how to divide the work to exactly fit for two weeks and from the second iteration we learned to finish everything that was needed. If we did not finish one of our tasks we put it aside and kept this task for the end of the last iteration, where we left a few days to return to the completion of previous tasks.
