@@ -28,7 +28,7 @@ Ussing app|The volunteer can login and fill in events: in real time or after the
 [risk]:https://github.com/ShiraCahen/Parents-Patrol/wiki/Risk-Managment
 
 ## UML Modeling:
-<img src = "https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/deployment%20diagram.PNG"/>
+<img src = "https://github.com/ShiraCahen/Parents-Patrol/blob/master/pic/use-case.PNG"/>
 
 ## CRC Cards:
 
