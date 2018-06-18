@@ -8,7 +8,7 @@
 * add option for admin to add and delete gardens and places
 
 ## Team Roals:
-* Lilach:making icons for loading application to google play &app store .
+* Lilach:making icons for loading application to google play &app store and the optiong to download the data reports (excel file).
 * Noa: write wiki page for iteration 4 & Change the format of fetching information from the database & add logout button.
 * Efi: Loading the app to google play & app store.
 * Ori: making statistics from the report(via excel).
